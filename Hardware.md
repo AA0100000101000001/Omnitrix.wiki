@@ -44,6 +44,10 @@ mechanical, optical, magnetic, and electromagnetic induction
 
 ## LEDs
 
+### RGB LEDs
+
+#### Useful Links
+
 ### NeoPixel Ring
 
 #### Useful Links
