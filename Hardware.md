@@ -18,19 +18,23 @@ Documentation for the hardware.
 
 ## Rotary Encoder
 
+### Micro Switch Rotary Encoder
+
+#### Useful Links
+
 ### The Classic Rotary Encoder
 
 #### Component Comparisons
 
 mechanical, optical, magnetic, and electromagnetic induction
 
-##### Useful Links
+#### Useful Links
 
 ### Hall Effect Sensor
 
 #### Component Comparisons
 
-##### Useful Links
+#### Useful Links
 
 ## Sound
 
