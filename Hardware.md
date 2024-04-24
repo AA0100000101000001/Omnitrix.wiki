@@ -1,17 +1,23 @@
 Documentation for the hardware.
 
-# Microcontroller
+# Components
 
-## Board Comparisons
+## Microcontroller
 
-# LCD Display
+### Board Comparisons
 
-# Micro Switches
+## LCD Display
 
-# Rotary Encoder
+## Micro Switches
 
-# Sound
+## Rotary Encoder
 
-# LEDs
+## Sound
 
-# Battery
+## LEDs
+
+## Battery
+
+# PCB Design
+
+# Soldering
