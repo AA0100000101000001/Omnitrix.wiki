@@ -18,10 +18,6 @@ Documentation for the hardware.
 
 ## Rotary Encoder
 
-### Micro Switch Rotary Encoder
-
-#### Useful Links
-
 ### The Classic Rotary Encoder
 
 #### Component Comparisons
@@ -29,6 +25,16 @@ Documentation for the hardware.
 mechanical, optical, magnetic, and electromagnetic induction
 
 #### Useful Links
+
+[[Reliably debouncing rotary encoders with Arduino and ESP32](https://garrysblog.com/2021/03/20/reliably-debouncing-rotary-encoders-with-arduino-and-esp32/)]
+
+### Micro Switch Rotary Encoder
+
+An alternative of a rotary encoder using micro switches and 3D printed parts. 
+
+#### Useful Links
+
+[Better rotary encoder | 3D printed](https://www.youtube.com/watch?v=I41c4Bo2q7I)
 
 ### Hall Effect Sensor
 
