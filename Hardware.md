@@ -30,7 +30,7 @@ mechanical, optical, magnetic, and electromagnetic induction
 
 ### Micro Switch Rotary Encoder
 
-An alternative of a rotary encoder using micro switches and 3D printed parts. 
+An alternative to a rotary encoder using micro switches and 3D printed parts. 
 
 #### Useful Links
 
