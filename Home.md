@@ -29,4 +29,9 @@ How the project is envisioned in it's final form
 * More advanced animation with fade outs and smoother transitions
 
 # Prototype Roadmap
+I have thought three ways a prototype can be build. Here they are measured by difficulty:
+## Use of esp32-s3 LCD 1.28 and custom shield
+Use of [ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) by Waveshare and a custom shield for it's 1.27 mm header pins. Will not test the battery
+## Use of a custom esp32-s3 board with parts from the market
+## Use of a custom esp32-s3 board with custom LCD Display shield
 
