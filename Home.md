@@ -11,7 +11,7 @@ How the project is envisioned in it's final form
 * Display screen with measurements of a smart watch (1.28 inches)
 * Touch screen is not necessary
 * Rotary mechanism that can control the alien selection. Ideally with four pulses per revolution. The dial will have four holes so light from the LEDs can pass from bellow and so it can rotate infinitely
-* Pop up mechanism that can pop up the core with the push of a button. A micro switch facing downwards will be attached to the core so that it can sense when the core is pressed down and another one facing the place of the button so that it can activate along with a latch mechanism outside from the core. The micro switch facing downwards needs to be able to be activated without the core being popped up
+* Pop up mechanism that can pop up the core with the push of a button. A micro switch facing downwards will be attached to the core so that it can sense when the core is pressed down and another one facing the place of the button so that it can activate along with a latch mechanism outside from the core. The micro switch facing downwards needs to be able to be activated without the core being popped up and the micro switch facing forwards needs to be able to be activated when the core is popped up.
 * Buzzer for sound
 * RGB LEDs attached to the core bellow the dial. Light can pass through the transparent parts of the core
 * USB Type C for re-programming
