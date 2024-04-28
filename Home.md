@@ -23,7 +23,7 @@ How the project is envisioned in it's final form
 * Settings for testing software and different hardware
 * Animation and showcasing of aliens
 * Four modes of control
-* Sleep mode for power saving
+* Sleep mode for power saving, it can wake up by the pop up button and the rotary movement
 * Energy system
 * Aliens saved in vector so that their order can be changed depending on usage
 * More advanced animation with fade outs and smoother transitions
