@@ -10,6 +10,8 @@ Documentation for the hardware.
 
 ### Useful Links
 
+[GC9A01 Driver Datasheet](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.28/GC9A01A.pdf)
+
 ## Micro Switches
 
 ### Component Comparisons
