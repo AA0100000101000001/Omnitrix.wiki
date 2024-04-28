@@ -26,7 +26,7 @@ mechanical, optical, magnetic, and electromagnetic induction
 
 #### Useful Links
 
-[[Reliably debouncing rotary encoders with Arduino and ESP32](https://garrysblog.com/2021/03/20/reliably-debouncing-rotary-encoders-with-arduino-and-esp32/)]
+[Reliably debouncing rotary encoders with Arduino and ESP32](https://garrysblog.com/2021/03/20/reliably-debouncing-rotary-encoders-with-arduino-and-esp32/)
 
 ### Micro Switch Rotary Encoder
 
