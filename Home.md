@@ -29,9 +29,18 @@ How the project is envisioned in it's final form
 * More advanced animation with fade outs and smoother transitions
 
 # Prototype Roadmap
+## Software
+For the software I will mostly focus on some bare essentials to better focus on the hardware:
+* Settings for testing software and different hardware
+* Animation and showcasing of aliens
+* Four modes of control
+* Sleep mode for power saving
+## Hardware
 I have thought three ways a prototype can be build. Here they are measured by difficulty:
-## Use of esp32-s3 LCD 1.28 and custom shield
-Use of [ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) by Waveshare and a custom shield for it's 1.27 mm header pins. Will not test the battery
-## Use of a custom esp32-s3 board with parts from the market
-## Use of a custom esp32-s3 board with custom LCD Display shield
+### Use of esp32-s3 LCD 1.28 and custom shield
+Use of [ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) by Waveshare and a custom shield for it's 1.27 mm header pins. It can be a good starting point to test the MCU in a small board. For the rotary mechanism a dual hall sensor and magnets with a bearing will be used. The micro switches can be placed the way they are described above. Some pins are connected to an accelerometer/gyroscope so they are kind of limited. Will not test the battery and won't add LEDs for this one.
+### Use of a custom esp32-s3 board with parts from the market
+Use of a ready LCD display with board and a rotary encoder that is used in some smart knobs. The custom board will be based on the [ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) board. [Esp32-s3r2 Dev Board](https://www.waveshare.com/wiki/ESP32-S3-Pico) can be used to test the MCU. Will also test with a battery on this one and later will try LEDs.
+### Use of a custom esp32-s3 board that is connected to a custom LCD Display board
+Use of a custom LCD Display board that also has a dual hall effect sensor for rotary. It will be connected to the custom esp32-s3 board that has on-off switch, USB for programming, external flash, buzzer, micro switches, LEDs and battery monitoring circuit (no recharging for now).
 
