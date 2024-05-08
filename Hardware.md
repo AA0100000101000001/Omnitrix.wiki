@@ -23,7 +23,8 @@ The GC9A01 1.28 Inch Round LCD Display is appropriate for the project.
 
 ### Useful Links
 
-[GC9A01 Driver Datasheet](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.28/GC9A01A.pdf)
+[GC9A01 Driver Datasheet](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.28/GC9A01A.pdf) <br>
+[LQ128R-IG01 TFT LCD MODULE Datasheet](https://p.globalsources.com/IMAGES/PDT/SPEC/260/K1192291260.pdf) (Contains mechanical drawing, pin description and electrical characteristics for the LCD Module)
 
 ## Micro Switches
 
