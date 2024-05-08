@@ -4,9 +4,22 @@ Documentation for the hardware.
 
 ## Microcontroller
 
+For the MCU the Esp32-S3R2 chip is going to be used since it is also used in similar boards by Waveshare. The Esp32-S3-Pico Dev Board can be used for testing it.
+
 ### Board Comparisons
 
+There are some ready boards with a rotary encoder, an LCD Display and a MCU from the market that can be used. This is a list comparing them on how suitable they are for the project specifications:
+
+### Useful Links
+
+[ESP32-S3 Datasheet](https://files.waveshare.com/upload/f/f7/Esp32-s3_datasheet_en_%281%29.pdf) <br>
+[ESP32-S3 Technical Reference Datasheet](https://files.waveshare.com/upload/9/9e/Esp32-s3_technical_reference_manual_en_%281%29.pdf) <br>
+[Waveshare ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) <br>
+[Waveshare ESP32-S3-Pico Dev Board](https://www.waveshare.com/wiki/ESP32-S3-Pico)
+
 ## LCD Display
+
+The GC9A01 1.28 Inch Round LCD Display is appropriate for the project.
 
 ### Useful Links
 
