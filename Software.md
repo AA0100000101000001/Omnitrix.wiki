@@ -1,5 +1,7 @@
 # Mode States
 
+### State Index
+
 # Deep Sleep Mode
 
 ## Useful Links
@@ -14,6 +16,6 @@
 
 # Sound
 
-### Sound File Index
+### Sound Files Index
 
 ## Useful Links
