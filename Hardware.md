@@ -8,7 +8,26 @@ For the MCU the Esp32-S3R2 chip is going to be used since it is also used in sim
 
 ### Board Comparisons
 
-There are some ready boards with a rotary encoder, an LCD Display and a MCU from the market that can be used. This is a list comparing them on how suitable they are for the project specifications:
+There are some ready boards with a rotary encoder, an LCD Display and a MCU from the market that can be used. This is a list comparing them on how suitable they are for the project specifications:  
+
+| Board | Pros | Cons |
+|----|----|----|
+| [ESP32-S3-Touch-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.28) | LiPo battery charging header | Few free pins to use for peripherals |
+| | Touch Display | No Rotary Encoder |
+| [M5Dial](https://docs.m5stack.com/en/core/M5Dial)| Rotary Encoder | Bulky size |
+| | Buzzer | Can't add support to this code (Hey I should probably use this board in the future) |
+| | Under-screen button| Unusual connector for pins |
+| | Built-in charging circuit| | 
+| | Touch Display | | 
+| | Free pins to use for peripherals | |
+| | Touch Screen | | 
+| [MaTouch ESP32 Rotary](https://www.makerfabs.com/matouch-esp32-s3-rotary-ips-display-with-touch-2-1-st7701.html) | Rotary Encoder | Too big display screen for a watch |  
+| | Touch Screen | Few free pins to use for peripherals | 
+| [ZX2D10GE01R](https://www.aliexpress.us/item/3256804935405680.html) | Rotary Encoder | Too big display screen for a watch | 
+| [ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) | A lot of free pins to use for peripherals | No Embedded Rotary Encoder |
+| | LiPo battery charging header | Have to make own PCB shield to use pins |
+| | Can make 4 pulse rotary encoder to be more accurate | Have to learn more about electronics | 
+| | Cheap price | |
 
 ### Useful Links
 
