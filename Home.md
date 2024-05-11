@@ -38,9 +38,30 @@ For the software I will mostly focus on some bare essentials to better focus on 
 ## Hardware
 I have found three ways a prototype can be build. Here they are measured by difficulty:
 ### Use of esp32-s3 LCD 1.28 and custom shield
-Use of [ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) by Waveshare and a custom shield for it's 1.27 mm header pins. It can be a good starting point to test the MCU in a small board. For the rotary mechanism a dual hall sensor and magnets with a bearing will be used. The micro switches can be placed the way they are described above. Some pins are connected to an accelerometer/gyroscope so they are kind of limited. Will not test the battery and won't add LEDs for this one.
+Use of [ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) by Waveshare and a custom shield for it's 1.27 mm header pins. It can be a good starting point to test the MCU in a small board. For the rotary mechanism a dual hall sensor and magnets with a bearing will be used. The micro switches can be placed the way they are described above. Some pins are connected to an accelerometer/gyroscope so they are kind of limited. Will not test the battery and won't add LEDs for this one. <br>
+#### PCBs that need to be designed for testing:
+- [ ] Test PCBs for SMD micro switches (To test the correct connection for active high implementation)
+- [ ] Testing shield for the Esp32-S3 LCD 1.28 Inch board (Header conversion to 2.54 mm)
+#### PCBs that need to be designed for final:
+- [ ] Omnitrix shield for the Esp32-S3 LCD 1.28 Inch board
 ### Use of a custom esp32-s3 board with parts from the market
 Use of a ready LCD display with board and a rotary encoder that is used in some smart knobs. The custom board will be based on the [ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) board. [Esp32-s3r2 Dev Board](https://www.waveshare.com/wiki/ESP32-S3-Pico) can be used to test the MCU. Will also test with a battery on this one and later will try LEDs.
+#### PCBs that need to be designed for testing:
+- [ ] Test PCBs for SMD micro switches (To test the correct connection for active high implementation)
+- [ ] Test PCDs for DMG1012T-7 (for LCD) and ME6217C33M5G (for battery) to test these specific components that are not through hole
+- [ ] Bare minimum Esp32-S3 board
+#### PCBs that need to be designed for final:
+- [ ] Esp32-S3 round Omnitrix board
+- [ ] Battery PCB that connects to the board
 ### Use of a custom esp32-s3 board that is connected to a custom LCD Display board
 Use of a custom LCD Display board that also has a dual hall effect sensor for rotary. It will be connected to the custom esp32-s3 board that has on-off switch, USB for programming, external flash, buzzer, micro switches, LEDs and battery monitoring circuit (no recharging for now).
+#### PCBs that need to be designed for testing:
+- [ ] Test PCBs for SMD micro switches (To test the correct connection for active high implementation)
+- [ ] Test PCDs for DMG1012T-7 (for LCD) and ME6217C33M5G (for battery) to test these specific components that are not through hole
+- [ ] LCD Display with dual hall effect sensor (2.54 mm pin headers that can be placed on a breadboard)
+- [ ] Bare minimum Esp32-S3 board
+#### PCBs that need to be designed for final:
+- [ ] Esp32-S3 round Omnitrix board
+- [ ] LCD Display with dual hall effect sensor
+- [ ] Battery PCB that connects to the board
 
