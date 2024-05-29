@@ -6,6 +6,8 @@
 
 ## Useful Links
 
+[Esp32 Deep Sleep Arduino IDE Wake Up Sources by randomnerdtutorials](https://randomnerdtutorials.com/esp32-deep-sleep-arduino-ide-wake-up-sources/)
+
 # User Input Programming
 
 ## Useful Links
