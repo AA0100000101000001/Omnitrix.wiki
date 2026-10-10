@@ -104,6 +104,7 @@ An alternative to a rotary encoder using micro switches and 3D printed parts.
 # PCB Design
 
 ## Useful Links
+[PCB Layout Design for Esp32-S3](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html#pcb-layout-design)
 
 # Soldering
 
