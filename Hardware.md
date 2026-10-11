@@ -4,7 +4,7 @@ Documentation for the hardware.
 
 ## Microcontroller
 
-For the MCU the Esp32-S3R2 chip is going to be used since it is also used in similar boards by Waveshare. The Esp32-S3-Pico Dev Board can be used for testing it.
+For the MCU the Esp32-S3R2 chip is going to be used since it is also used in similar boards by Waveshare. The Esp32-S3-Pico Dev Board can be used for testing it. If the code uses up to 4 mb then potentially a ESP32-S3FH4R2 chip can be used in the PCB instead of the ESP32-S3R2 so no additional flash needs to be included.
 
 ### Board Comparisons
 
