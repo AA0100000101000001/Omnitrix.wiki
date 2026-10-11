@@ -2,7 +2,8 @@
 # Programming
 
 ## Useful Links
-[Arduino esp32](https://docs.espressif.com/projects/arduino-esp32/en/latest/index.html)
+[Arduino esp32](https://docs.espressif.com/projects/arduino-esp32/en/latest/index.html)  
+[Esp32 Performance](https://docs.espressif.com/projects/esp-idf/en/v6.1/esp32/api-guides/performance/index.html)
 
 # Mode States
 
