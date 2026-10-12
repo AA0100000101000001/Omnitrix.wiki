@@ -34,7 +34,7 @@ There are some ready boards with a rotary encoder, an LCD Display and a MCU from
 [ESP32-S3 Datasheet](https://files.waveshare.com/upload/f/f7/Esp32-s3_datasheet_en_%281%29.pdf) <br>
 [ESP32-S3 Technical Reference Datasheet](https://files.waveshare.com/upload/9/9e/Esp32-s3_technical_reference_manual_en_%281%29.pdf) <br>
 [Waveshare ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28) <br>
-[Waveshare ESP32-S3-Pico Dev Board](https://www.waveshare.com/wiki/ESP32-S3-Pico)
+[Waveshare ESP32-S3-Pico Dev Board](https://docs.waveshare.com/ESP32-S3-Pico)
 
 ## LCD Display
 
@@ -99,7 +99,10 @@ An alternative to a rotary encoder using micro switches and 3D printed parts.
 
 ## Battery
 
+For the testing phase a 18650 Li-on battery can be used. Ideally with protection and marked as 3.7 V. It can be recharged with a battery charger externally. For connection with the Esp32-S3-Pico the VSYS pin can be used as it leads to the MP28164 High efficiency DC-DC buck-boost chip that has 1.2V to 5.5V Input Work Range. 
+
 ### Useful Links
+[MP28164 Datasheet](https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/datasheet/lang/en/sku/MP28164GD-Z/document_id/1764)
 
 # PCB Design
 
