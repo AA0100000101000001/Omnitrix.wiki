@@ -22,6 +22,7 @@
 # LCD Display Programming
 
 ## Useful Links
+[Locating Problems Using Guru Meditation Error Printing](https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/advanced-development/debugging/guru-meditation.html#locating-problems-using-guru-meditation-error-printing)
 
 # Sound
 
