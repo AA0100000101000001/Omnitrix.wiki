@@ -4,7 +4,7 @@ Documentation for the hardware.
 
 ## Microcontroller
 
-For the MCU the Esp32-S3R2 chip is going to be used since it is also used in similar boards by Waveshare. The Esp32-S3-Pico Dev Board can be used for testing it. If the code uses up to 4 mb then potentially a ESP32-S3FH4R2 chip can be used in the PCB instead of the ESP32-S3R2 so no additional flash needs to be included.
+Esp32 is going to be used as it's cheap, can utilize deep sleep and it's fast for use of display.
 
 ### Board Comparisons
 
@@ -28,6 +28,14 @@ There are some ready boards with a rotary encoder, an LCD Display and a MCU from
 | | LiPo battery charging header | Have to make own PCB shield to use pins |
 | | Can make 4 pulse rotary encoder to be more accurate | Have to learn more about electronics | 
 | | Cheap price | |
+
+### Chip selection
+
+For the MCU the Esp32-S3R2 chip is going to be used since it is also used in similar boards by Waveshare. The Esp32-S3-Pico Dev Board can be used for testing it. If the code uses up to 4 mb then potentially a ESP32-S3FH4R2 chip can be used in the PCB instead of the ESP32-S3R2 so no additional flash needs to be included.
+
+### Memory Partition
+
+Since the images are going to be saved in program memory no SPIFFS will be needed. The partition can also include setup for Over The Air Updates (OTA).
 
 ### Useful Links
 
@@ -103,6 +111,11 @@ For the testing phase a 18650 Li-on battery can be used. Ideally with protection
 
 ### Useful Links
 [MP28164 Datasheet](https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/datasheet/lang/en/sku/MP28164GD-Z/document_id/1764)
+
+## Wi-Fi
+Wi-Fi can be used to upload the firmware while the ESP32 is inside the Omnitrix case. The ADC2 pins that are connected to the LCD can normally be used as digital pins but not as analog they just need to be initialized as digital pins. 
+
+### Useful Links
 
 # PCB Design
 
