@@ -22,7 +22,9 @@
 # LCD Display Programming
 
 ## Useful Links
-[Locating Problems Using Guru Meditation Error Printing](https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/advanced-development/debugging/guru-meditation.html#locating-problems-using-guru-meditation-error-printing)
+[Locating Problems Using Guru Meditation Error Printing](https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/advanced-development/debugging/guru-meditation.html#locating-problems-using-guru-meditation-error-printing)  
+[Guru Meditation Error solution for arduino core 3.x](https://github.com/Bodmer/TFT_eSPI/issues/3332#issuecomment-2198238894)  
+[Another potential solution for Guru Meditation Error](https://github.com/Bodmer/TFT_eSPI/issues/3464#issuecomment-2330776514)  
 
 # Sound
 
