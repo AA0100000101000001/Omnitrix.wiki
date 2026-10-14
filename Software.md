@@ -13,8 +13,8 @@
 
 ## Useful Links
 
-[Esp32 Deep Sleep Arduino IDE Wake Up Sources by randomnerdtutorials](https://randomnerdtutorials.com/esp32-deep-sleep-arduino-ide-wake-up-sources/)
-[System Time - ESP32 System API](https://docs.espressif.com/projects/esp-idf/en/v6.1/esp32s3/api-reference/system/system_time.html)
+[Esp32 Deep Sleep Arduino IDE Wake Up Sources by randomnerdtutorials](https://randomnerdtutorials.com/esp32-deep-sleep-arduino-ide-wake-up-sources/)  
+[System Time - ESP32 System API](https://docs.espressif.com/projects/esp-idf/en/v6.1/esp32s3/api-reference/system/system_time.html)  
 
 # User Input Programming
 
