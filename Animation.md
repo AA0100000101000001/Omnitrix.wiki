@@ -1,4 +1,6 @@
 # Precompiled Animation
+
+## Memory test
 From a test on the main project:
 - Free Internal Heap: 297860
 - Min Free Internal Heap: 292712
@@ -6,6 +8,7 @@ From a test on the main project:
 - Free PSRAM: 2093384
 That means free PSRAM is 2 MB and free flash is 297 KB
 
+## Time test
 ### Animation frames for certain CPU frequencies
 This is the speed of the animation frames in 80Mhz:
 ```C
@@ -65,5 +68,13 @@ FPS = 1000/24.18 = 41.4 frames per second
 # Procedural Animation
 
 <img width="240" height="240" alt="omnitrix-start" src="https://github.com/user-attachments/assets/4734d59a-c219-407e-a7cc-b3d69cc09681" />
+
+## Time test
+This is the speed of the animation frames in 80Mhz:
+```C
+
+
+````
+
 
 must add sidebar for the pages
